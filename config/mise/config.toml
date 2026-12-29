@@ -1,0 +1,59 @@
+[settings]
+# .nvmrc / .node-version を引き続き読む
+idiomatic_version_file_enable_tools = ["node"]
+
+[dotfiles]
+"~/.zshrc" = { source = "~/dotfiles/zshrc" }
+"~/.vim/vimrc" = { source = "~/dotfiles/vim/vimrc" }
+"~/.vim/gvimrc" = { source = "~/dotfiles/vim/gvimrc" }
+"~/.sshrc" = { source = "~/dotfiles/sshrc" }
+"~/.sshrc.d" = { source = "~/dotfiles/sshrc.d" }
+"~/.config/mise" = { source = "~/dotfiles/config/mise" }
+"~/.config/git" = { source = "~/dotfiles/config/git" }
+"~/.config/ghostty" = { source = "~/dotfiles/config/ghostty" }
+"~/.config/herdr/config.toml" = { source = "~/dotfiles/config/herdr/config.toml" }
+"~/.config/lazygit" = { source = "~/dotfiles/config/lazygit" }
+"~/.config/nvim" = { source = "~/dotfiles/config/nvim" }
+"~/.config/starship.toml" = { source = "~/dotfiles/config/starship.toml" }
+#"~/.config/tmux" = { source = "~/dotfiles/config/tmux" }
+#"~/.config/irb" = { source = "~/dotfiles/config/irb" }
+#"~/.config/screen" = { source = "~/dotfiles/config/screen" }
+
+[tools]
+node = "24"
+python = "3.13"
+deno = "latest"
+uv = "latest"
+
+[bootstrap.packages]
+"brew:awscli" = "latest"
+"brew:bash" = "latest"
+"brew:curl" = "latest"
+#"brew:duckdb" = "latest"
+#"brew:ffmpeg" = "latest"
+"brew:fzf" = "latest"
+"brew:gh" = "latest"
+"brew:git" = "latest"
+"brew:git-crypt" = "latest"
+"brew:git-delta" = "latest"
+"brew:glow" = "latest" # vimでmarkdown previewする
+#"brew:graphviz" = "latest"
+"brew:herdr" = "latest"
+"brew:jq" = "latest"
+"brew:lazygit" = "latest"
+"brew:macvim" = "latest"
+"brew:mise" = "latest"
+"brew:nbping" = "latest"
+"brew:netcat" = "latest"
+"brew:nkf" = "latest"
+"brew:pstree" = "latest"
+"brew:ripgrep" = "latest"
+"brew:shellcheck" = "latest"
+"brew:starship" = "latest"
+"brew:telnet" = "latest"
+"brew:wget" = "latest"
+"brew:yazi" = "latest"
+"brew-cask:copilot-cli" = "latest"
+"brew-cask:ghostty" = "latest"
+"brew-cask:git-credential-manager" = "latest"
+
