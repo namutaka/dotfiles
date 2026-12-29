@@ -9,4 +9,5 @@
 localrc
 
 /.npm
+/config/herdr/session-snapshots/
 

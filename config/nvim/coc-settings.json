@@ -9,7 +9,19 @@
   "hover.floatConfig.border": true,
   "diagnostic.floatConfig.border": true,
 
+  "diagnostic-languageserver.filetypes": {
+    "vim": "vint",
+    "markdown": [ "write-good", "markdownlint" ],
+    "sh": "shellcheck",
+    "yaml": [ "yamllint" ],
+    "systemd": "systemd-analyze"
+  },
+
+  "list.source.grep.args": ["--smart-case"],
+  "list.source.words.defaultOptions": ["--interactive", "--ignore-case"],
+
   "languageserver": {
+
     // coc-json
     // "json": {},
 
@@ -30,10 +42,22 @@
     // "python": {},
 
     // scala / metals
-    "metals": {
-      "command": "metals-vim",
-      "rootPatterns": ["build.sbt"],
-      "filetypes": ["scala", "sbt"]
+    //"metals": {
+    //  "command": "metals-vim",
+    //  "rootPatterns": ["build.sbt"],
+    //  "filetypes": ["scala", "sbt"]
+    //},
+
+    // terraform / terraform-lsp
+    "terraform": {
+      "command": "terraform-ls",
+      "args": ["serve"],
+      "filetypes": [
+        "terraform",
+        "tf"
+      ],
+      "initializationOptions": {},
+      "settings": {}
     }
   }
 }

@@ -153,7 +153,7 @@ call which_key#register('<Space>', "g:which_key_map")
 
 nnoremap <silent> <Space>ls :CocSearch<space>
 
-nmap <silent> <Space>f <Cmd>call ddu#start({})<CR>
+"nmap <silent> <Space>f <Cmd>call ddu#start({})<CR>
 nmap <silent> <Space>b <Cmd>call ddu#start({ 'ui': 'ff', 'sources': [{'name': 'buffer'}] })<CR>
 
 nnoremap <silent><nowait> <Space> :<c-u>WhichKey '<Space>'<CR>

@@ -337,6 +337,34 @@ augroup MyAutoCmd
   " markdown
   autocmd FileType markdown set wrap|let b:noStripWhitespace=1
 
+  autocmd FileType MarkdownPreview set nowrap nolist nonumber listchars=
+
+  autocmd TerminalWinOpen * setlocal bufhidden=hide
+  autocmd TerminalWinOpen,BufWinEnter * if &buftype == 'terminal'
+        \ | setlocal bufhidden=hide filetype=terminal
+        \ | endif
+  autocmd FileType terminal set nolist nonumber listchars=
+
 augroup END
 
 " vim:ft=vim foldmethod=marker sw=2
+
+command! MarkdownPreview call s:MarkdownPreview()
+
+function! s:MarkdownPreview()
+  let l:current_window = win_getid()
+
+  let l:filename = expand('%:p')
+  enew
+
+  let bufnr = term_start(['glow', '-w', '120', l:filename],
+  \ {'term_cols': 240, 'curwin': v:true, 'term_finish': 'open',
+  \ 'term_highlight': 'Normal', 'term_name': 'MarkdownPreview'
+  \ })
+
+  " 取得したバッファの filetype を設定
+  call setbufvar(bufnr, '&filetype', 'MarkdownPreview')
+
+  " 元のウィンドウに戻る
+  "call win_gotoid(l:current_window)
+endfunction

@@ -44,6 +44,8 @@ let g:fern#default_exclude = hide_dirs . '\|' . hide_files  " here you exclude t
 
 nnoremap <silent> <Leader><Leader> :Fern . -drawer -reveal=% -toggle<CR>
 
+nnoremap <silent> <Space>f :Fern . -reveal=%<CR>
+
 function! s:init_fern() abort
 
   setlocal nonumber
@@ -295,4 +297,6 @@ repo = 'Shougo/ddu-filter-matcher_substring'
 repo = 'Shougo/ddu-filter-matcher_hidden'
 [[plugins]]
 repo = 'Shougo/ddu-kind-file'
+[[plugins]]
+repo = 'Shougo/ddu-filter-sorter_alpha'
 

@@ -17,16 +17,17 @@ call ddu#custom#patch_global({
 \   'sources': [
 \     {'name': 'buffer'},
 \     {'name': 'file', 'params': {}},
-\     {'name': 'file_old', 'params': {}},
 \   ],
 \   'sourceOptions': {
 \     'buffer': {
 \       'matchers': ['matcher_substring'],
 \       'columns': [],
+\       'sorters': [ 'sorter_alpha' ],
 \     },
 \     'file': {
 \       'matchers': ['matcher_relative'],
 \       'columns': ['filename'],
+\       'sorters': [ 'sorter_alpha' ],
 \     },
 \   },
 \   'kindOptions': {
@@ -43,24 +44,10 @@ call ddu#custom#patch_global({
 \     'filer': {
 \       'split': IfNvim('floating', 'no'),
 \       'previewFloating': v:true,
-\       'sort': 'time',
 \     }
 \   },
 \ })
 
-
-" prefix key
-nnoremap    [ddu]   <Nop>
-nmap    <C-q>  [ddu]
-
-nmap <silent> [ddu]? <Cmd>map [ddu]<CR>
-
-nmap <silent> [ddu]f <Cmd>call ddu#start({})<CR>
-
-nmap <silent> [ddu]b <Cmd>call ddu#start({
-\   'ui': 'ff',
-\   'sources': [{'name': 'buffer'}],
-\ })<CR>
 
 
 " ddu filer UI内の操作
